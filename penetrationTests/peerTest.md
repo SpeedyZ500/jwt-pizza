@@ -264,3 +264,7 @@ It is useful to have a second set of eyes to look over your security issues, I d
 It is my understanding that my partner learned much the same. Though I think he also learned to investigate the code more thouroghly. I was able to thwart several of his attacks becasue of things I did to reduce the number of lines of code I had.
 
 The most common vulnerabiliites were Identification and Authentication Failures, Broken Access Control, and Security Misconfiguration. Hardening didn't change his results much becasue we targeted different things.
+
+I now know that it is important to write secure code the first time, that way you don't have a bunch of security vulneribilities that you have to resolve later, combing through the code to identify them. Thankfully AI is a big help in identifying the issues, though the vulnribilities themselves may not be possible to test using AI.
+
+I gave Thomas Jones 5 stars.
